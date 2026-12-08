@@ -11,7 +11,7 @@
 | `/app/privacy/` | `app/privacy/index.html` | 자리만 — 앱 출시 전에 처리방침 전문 |
 | `/app/terms/` | `app/terms/index.html` | 자리만 — 앱 출시 전에 이용약관 전문 |
 | 없는 주소 | `404.html` | 첫 화면 안내 |
-| `/pack/release/` · `/pack/test/` | `pack/<채널>/manifest.json` · `manifest.sig` · `files/<sha256>` | 앱 콘텐츠 원격 꾸러미(APP-129) — 2026-12-09 순번 2 |
+| `/pack/release/` · `/pack/test/` | `pack/<채널>/manifest.json` · `manifest.sig` · `files/<sha256>` | 앱 콘텐츠 원격 꾸러미(APP-129) — 2026-12-09 순번 3 |
 
 ## 원격 꾸러미(앱 콘텐츠 갱신)
 
