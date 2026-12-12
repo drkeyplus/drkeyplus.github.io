@@ -10,6 +10,7 @@
 | `/` | `index.html` | 채널 소개 · 인스타그램/유튜브 링크 · 앱 준비 중 |
 | `/app/privacy/` | `app/privacy/index.html` | 앱 처리방침 전문(앱 안 글과 같음 · 2026-12-12 v0.5) · 판 고정 주소 `/app/privacy/<판>/` |
 | `/app/terms/` | `app/terms/index.html` | 앱 이용약관 전문(앱 안 글과 같음 · 2026-12-12 v0.5) · 판 고정 주소 `/app/terms/<판>/` |
+| `/app/beta/` | `app/beta/index.html` · `app/beta/img/01~10.png` | 갤럭시 체험판 설치 안내(2026-12-13 · 원본 `O:/닥터키플러스/05_앱_플랫폼/05_베타/갤럭시_설치_안내_2026-12-13/` · 첫 화면에 연결 안 함 · noindex) · 보내는 날 「모두 잠기는 날」을 굽는 날 + 29일로 고친다 |
 | 없는 주소 | `404.html` | 첫 화면 안내 |
 | `/pack/release/` · `/pack/test/` | `pack/<채널>/manifest.json` · `manifest.sig` · `files/<sha256>` | 앱 콘텐츠 원격 꾸러미(APP-129) — 2026-12-09 순번 3 |
 
