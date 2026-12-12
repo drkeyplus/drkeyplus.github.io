@@ -61,3 +61,13 @@ footer { border-top: 1px solid var(--line); margin-top: 30px; padding-top: 16px;
 footer a { color: var(--muted); }
 footer nav a { margin-right: 14px; display: inline-block; }
 a { color: var(--blue); }
+/* 앱 처리방침 · 이용약관(앱 안 글을 그대로 옮긴 쪽 · 2026-12-12) */
+.ver { color: var(--muted); font-size: .9rem; }
+.terms h1 { font-size: 1.4rem; margin: 0 0 12px; }
+.terms h2 { font-size: 1.1rem; margin: 18px 0 6px; }
+.terms h3 { font-size: 1.02rem; margin: 22px 0 6px; }
+.terms ol { padding-left: 1.3em; margin: 0 0 12px; }
+.terms li { margin-bottom: 4px; }
+.terms table { display: block; overflow-x: auto; border-collapse: collapse; font-size: .9rem; margin: 6px 0 14px; }
+.terms th, .terms td { border: 1px solid var(--line); padding: 7px 9px; vertical-align: top; min-width: 7em; }
+.terms th { background: var(--bg); text-align: left; }
