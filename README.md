@@ -12,9 +12,11 @@
 | `/app/terms/` | `app/terms/index.html` | 앱 이용약관 전문(앱 안 글과 같음 · 2026-12-12 v0.5) · 판 고정 주소 `/app/terms/<판>/` |
 | `/app/beta/` | `app/beta/index.html` · `app/beta/img/01~10.png` | 갤럭시 체험판 설치 안내(2026-12-13 · 원본 `O:/닥터키플러스/05_앱_플랫폼/05_베타/갤럭시_설치_안내_2026-12-13/` · 첫 화면에 연결 안 함 · noindex) · 보내는 날 「모두 잠기는 날」을 굽는 날 + 29일로 고친다 |
 | 없는 주소 | `404.html` | 첫 화면 안내 |
-| `/pack/release/` · `/pack/test/` | `pack/<채널>/manifest.json` · `manifest.sig` · `files/<sha256>` | 앱 콘텐츠 원격 꾸러미(APP-129) — 2026-12-09 순번 3 |
+| ~~`/pack/release/` · `/pack/test/`~~ | (2026-12-14 내림) | 앱 콘텐츠 원격 꾸러미(APP-129) — 맨글자라 누구나 받아 갈 수 있어 내렸다. 옮긴 곳 `E:/_삭제대기/2026-12-14_사이트_공개꾸러미/` |
 
 ## 원격 꾸러미(앱 콘텐츠 갱신)
+
+> **2026-12-14 내림(원장 「보안 잠금 최고로」)**: 이 저장소는 공개라 맨글자 꾸러미를 두면 앱을 뜯지 않아도 콘텐츠를 통째로 받아 간다. 앱은 새 판 확인이 실패할 뿐 깔린 내용으로 그대로 돈다. **다시 올릴 때는 잠근 원격 꾸러미로만**(앱 저장소 `docs/security.md` 「남은 구멍」). 아래는 옛 절차.
 
 - 만드는 곳 = 앱 저장소 `node tools/build-content/publish_pack.mjs --channel release|test --out C:/dev/drkeyplus-site/pack/<채널>` → 여기서 commit · push.
 - 손으로 고치지 않는다(서명이 깨지면 앱이 버린다). 개인키는 `C:/dev/keys/`에만 — 이 저장소에 절대 넣지 않는다.
